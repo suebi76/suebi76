@@ -16,7 +16,7 @@ I led the statewide pilot project *Mobiles Lernen mit Tablet-Computern* (2012–
 Learning app for secondary school students (NLQ). Web app, iOS, Niedersächsische Bildungscloud, IServ module. 20+ languages.
 
 ### [kimi-k-cli](https://github.com/suebi76/kimi-k-cli)
-Self-improving AI coding assistant for the terminal. Kimi K2.5 via NVIDIA NIM, 11 tools, plugin system.
+AI coding assistant for the terminal. Kimi K2.5 via NVIDIA NIM, 11 tools, self-improving.
 
 ### [KI-Chatbot-with-RAG](https://github.com/suebi76/KI-Chatbot-with-RAG)
 AI assistant for a teacher training course on digital classroom management. RAG, Gemini API, SSE streaming.
